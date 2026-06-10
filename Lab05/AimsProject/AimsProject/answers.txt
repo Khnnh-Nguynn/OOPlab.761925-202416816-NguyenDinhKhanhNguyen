@@ -1,0 +1,24 @@
+Lab 08 - Answers
+================
+
+3.4.1 Draw when mouse down
+- To make a dot appear when mouse is pressed (not just dragged), I added the same
+  drawingAreaMouseDragged method to the "On Mouse Pressed" event handler in Scene Builder
+  for the Pane. So both On Mouse Pressed and On Mouse Dragged call the same method.
+
+3.4.2 Eraser functionality
+- I used a TitledPane containing a VBox with two RadioButtons (Pen and Eraser)
+  and set their toggleGroup to the same group so only one can be selected at a time.
+- For the eraser logic, I check which RadioButton is selected in drawingAreaMouseDragged.
+  If eraser is selected, I draw circles with Color.WHITE instead of Color.BLACK.
+
+Section 9 - Exception handling notes
+- Added LimitExceededException to Cart.addMedia() to prevent adding more than 20 items
+- Added PlayerException to play() methods in DVD, Track, CD when length <= 0
+- Added throws Exception to Book.removeAuthor() when the author is not in the list
+- Updated Aims.java to wrap play() calls in try-catch blocks
+
+Section 12 - equals() and compareTo()
+- Two Media objects are equal if they have the same title AND same cost
+- compareTo() first compares by title alphabetically, then by cost if titles are the same
+- Used instanceof to check type before casting in equals()
