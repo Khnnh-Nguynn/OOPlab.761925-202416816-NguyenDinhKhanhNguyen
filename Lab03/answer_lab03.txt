@@ -1,0 +1,5 @@
+In the swap method, the DVD titles do not change, showing that the original object references in main were not swapped.
+In the changeTitle method, the jungleDVD title does change, showing that the method could modify the object through its reference.
+
+Conclusion:
+Java is pass-by-value — when objects are passed, the value of the reference (a copy of the reference) is passed, not the actual object itself.
